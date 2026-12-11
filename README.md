@@ -1,32 +1,36 @@
 # SHEIK KNALHA BOT
 
-\<div align="center">   \<img src="[https://i.ibb.co/Kp27tQJ8/banner.jpg](https://i.ibb.co/Kp27tQJ8/banner.jpg)" width="100%" alt="Sheik Knalha Bot">
+<div align="center">
 
-&#x20; \<h2>Desenvolvido por Garaki\</h2>
+  <img src="https://ibb.co/dwP6N3RH" width="100%" alt="Sheik Knalha Bot">
 
-&#x20; \<a href="[https://wa.me/553287103239](https://wa.me/553287103239)">     \<img src="[https://img.shields.io/badge/WhatsApp-Entrar%20em%20contato-25D366?style=for-the-badge&logo=whatsapp&logoColor=white](https://img.shields.io/badge/WhatsApp-Entrar%20em%20contato-25D366?style=for-the-badge\&logo=whatsapp\&logoColor=white)" alt="WhatsApp">   \</a>
+  <h2>Desenvolvido por Garaki</h2>
 
-&#x20; \<a href="[https://streamable.com/tbeg7e](https://streamable.com/tbeg7e)">
-&#x20;   \<img src="[https://img.shields.io/badge/Assistir-Apresentação%20do%20Desenvolvedor-red?style=for-the-badge&logo=streamable&logoColor=white](https://img.shields.io/badge/Assistir-Apresentação%20do%20Desenvolvedor-red?style=for-the-badge\&logo=streamable\&logoColor=white)" alt="Apresentação">
-&#x20; \</a>
+  <a href="https://wa.me/553287103239">
+    <img src="https://img.shields.io/badge/WhatsApp-Entrar%20em%20contato-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
+  </a>
 
-\<br>\<br>
+  <a href="https://streamable.com/tbeg7e">
+    <img src="https://img.shields.io/badge/Assistir-Apresentação%20do%20Desenvolvedor-red?style=for-the-badge&logo=streamable&logoColor=white" alt="Apresentação">
+  </a>
 
+  <br><br>
 
-\
+  ![Node.js](https://img.shields.io/badge/Node.js-24.x-339933?style=for-the-badge&logo=node.js&logoColor=white)
+  ![Termux](https://img.shields.io/badge/Termux-Android-black?style=for-the-badge&logo=android)
+  ![WhatsApp](https://img.shields.io/badge/WhatsApp-Bot-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
 
-
-\</div>
+</div>
 
 ---
 
-## Sobre o projeto
+## SOBRE O PROJETO
 
-O SHEIK KNALHA BOT é um projeto de automação para WhatsApp desenvolvido em Node.js, com suporte à instalação automatizada no Android através do Termux.
+O **SHEIK KNALHA BOT** é um projeto de automação para WhatsApp desenvolvido em Node.js, com suporte à instalação automatizada no Android através do Termux.
 
-## Instalação automática
+## INSTALAÇÃO AUTOMÁTICA
 
-Abra o Termux e execute:
+Abra o Termux e execute o comando abaixo:
 
 ```bash
 pkg update -y && pkg install -y git && git clone https://github.com/garakipsyco/sheik-knalha-bot.git && cd sheik-knalha-bot && chmod +x install.sh start.sh && bash install.sh && bash start.sh
@@ -40,63 +44,73 @@ O instalador prepara automaticamente:
 - FFmpeg e yt-dlp.
 - Diretórios necessários para o funcionamento.
 
-## Conectar ao WhatsApp
+## CONECTAR AO WHATSAPP
 
 1. Aguarde o bot iniciar.
-2. Localize o QR Code no terminal.
+2. Localize o QR Code exibido no terminal.
 3. Abra o WhatsApp no celular.
-4. Entre em **Dispositivos conectados**.
+4. Acesse **Dispositivos conectados**.
 5. Selecione **Conectar dispositivo**.
 6. Escaneie o QR Code.
 
-## Iniciar novamente
+## INICIAR NOVAMENTE
 
-Depois da instalação:
+Depois da instalação, utilize:
 
 ```bash
 cd ~/sheik-knalha-bot && bash start.sh
 ```
 
-## Atualizar o projeto
+## ATUALIZAR O PROJETO
+
+Para baixar as atualizações disponíveis no GitHub:
 
 ```bash
 cd ~/sheik-knalha-bot && git pull origin main
 ```
 
-Se houver alterações nas dependências:
+Se houver alterações nas dependências, execute:
 
 ```bash
 bash install.sh
 ```
 
-## Estrutura de dados
+Depois, inicie novamente:
 
-O projeto utiliza:
+```bash
+bash start.sh
+```
 
-- `database/BOT-QR/` — arquivos relacionados à conexão.
-- `database/users/` — dados dos usuários.
-- `database/` — banco de dados e configurações.
+## ESTRUTURA DE DADOS
 
-**Importante:** preserve esses diretórios durante atualizações para evitar perda de dados locais e da sessão.
+O projeto utiliza os seguintes diretórios e arquivos:
 
-## Contato e apresentação
+| Diretório | Finalidade |
+|---|---|
+| `database/BOT-QR/` | Arquivos relacionados à conexão |
+| `database/users/` | Dados dos usuários |
+| `database/` | Banco de dados e configurações |
+
+**Importante:** preserve esses diretórios durante atualizações para evitar perda de dados locais e da sessão do WhatsApp.
+
+## CONTATO E APRESENTAÇÃO
 
 **Desenvolvedor:** Garaki
 
-**WhatsApp:** +55 32 8710-3239
+**WhatsApp:** [+55 32 8710-3239](https://wa.me/553287103239)
 
-**Apresentação:** [https://streamable.com/tbeg7e](https://streamable.com/tbeg7e)
+**Apresentação do desenvolvedor:** [Assistir no Streamable](https://streamable.com/tbeg7e)
 
-## Repositório oficial
+## REPOSITÓRIO OFICIAL
 
 [GitHub — SHEIK KNALHA BOT](https://github.com/garakipsyco/sheik-knalha-bot)
 
 ---
 
-\<div align="center">
+<div align="center">
 
 **SHEIK KNALHA BOT**
 
 *Desenvolvimento, tecnologia e automação.*
 
-\</div>
+</div>
