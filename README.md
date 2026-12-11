@@ -4,7 +4,7 @@
 
   <img src="https://ibb.co/dwP6N3RH" width="100%" alt="Sheik Knalha Bot">
 
-  <h2>Desenvolvido por Garaki</h2>
+  <h2>Desenvolvido por Garaki & Sheik Knalha</h2>
 
   <a href="https://wa.me/553287103239">
     <img src="https://img.shields.io/badge/WhatsApp-Entrar%20em%20contato-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
@@ -95,11 +95,9 @@ O projeto utiliza os seguintes diretórios e arquivos:
 
 ## CONTATO E APRESENTAÇÃO
 
-**Desenvolvedor:** Garaki
+**Desenvolvedor:** Garaki & Sheik Knalha
 
 **WhatsApp:** [+55 32 8710-3239](https://wa.me/553287103239)
-
-**Apresentação do desenvolvedor:** [Assistir no Streamable](https://streamable.com/tbeg7e)
 
 ## REPOSITÓRIO OFICIAL
 
