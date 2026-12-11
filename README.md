@@ -14,10 +14,6 @@
     <img src="https://img.shields.io/badge/WhatsApp-Entrar%20em%20contato-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
   </a>
 
-  <a href="https://streamable.com/tbeg7e">
-    <img src="https://img.shields.io/badge/Assistir-Apresentação%20do%20Desenvolvedor-red?style=for-the-badge&logo=streamable&logoColor=white" alt="Apresentação">
-  </a>
-
   <br><br>
 
   ![Node.js](https://img.shields.io/badge/Node.js-24.x-339933?style=for-the-badge&logo=node.js&logoColor=white)
