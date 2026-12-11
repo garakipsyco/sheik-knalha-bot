@@ -2,7 +2,11 @@
 
 <div align="center">
 
-  <img src="https://ibb.co/dwP6N3RH" width="100%" alt="Sheik Knalha Bot">
+  <div align="center">
+  <a href="https://ibb.co/dwP6N3RH">
+    <img src="https://i.ibb.co/Kp27tQJ8/banner.jpg" width="100%" alt="Sheik Knalha Bot">
+  </a>
+</div>
 
   <h2>Desenvolvido por Garaki & Sheik Knalha</h2>
 
