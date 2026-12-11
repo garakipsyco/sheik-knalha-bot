@@ -1,0 +1,35 @@
+{
+  "name": "sheik-knalha-bot",
+  "version": "3.0.0",
+  "description": "Sheik Knalha — bot WhatsApp com plugins, otimizado para Termux/Android.",
+  "main": "index.js",
+  "scripts": {
+    "start": "bash start.sh",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "@systemzero/baileys": "file:vendor/systemzero-baileys",
+    "axios": "^1.7.2",
+    "better-sqlite3": "^12.4.1",
+    "chokidar": "^3.6.0",
+    "fluent-ffmpeg": "^2.1.3",
+    "form-data": "^4.0.0",
+    "node-cache": "^5.1.2",
+    "node-webpmux": "^3.1.7",
+    "pino": "^9.6.0",
+    "qrcode": "^1.5.3",
+    "qrcode-terminal": "^0.12.0",
+    "sharp": "^0.32.6",
+    "yt-dlp-exec": "^1.0.2",
+    "yt-search": "^2.10.4"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "baileys"
+  ],
+  "license": "MIT"
+}

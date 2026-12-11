@@ -1,0 +1,30 @@
+YOUTUBE / yt-dlp — autenticação opcional
+
+O bot funciona sem cookies quando o YouTube permite.
+
+Se aparecer:
+Sign in to confirm you're not a bot
+
+você tem duas opções:
+
+OPÇÃO A — arquivo de cookies
+Coloque um arquivo Netscape válido em:
+database/youtube-cookies.txt
+
+Ou defina no ambiente:
+YTDLP_COOKIES=C:\caminho\youtube-cookies.txt
+
+OPÇÃO B — usar cookies do navegador sem salvar arquivo
+Defina no Windows antes de iniciar:
+set YTDLP_COOKIES_FROM_BROWSER=chrome
+
+ou:
+set YTDLP_COOKIES_FROM_BROWSER=firefox
+
+No Termux/Linux, use:
+export YTDLP_COOKIES_FROM_BROWSER=firefox
+
+Observação:
+- Firefox costuma ser mais confiável para esse uso.
+- Não distribua youtube-cookies.txt junto com o bot.
+- Cookies são credenciais sensíveis.

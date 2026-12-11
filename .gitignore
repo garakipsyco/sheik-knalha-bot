@@ -1,0 +1,6 @@
+﻿.env
+.env.*
+database/config.json
+sessions/
+node_modules/
+*.log
